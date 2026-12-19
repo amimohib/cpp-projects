@@ -28,3 +28,5 @@ Hello, AI Course!
 ```
 
 This project is used to practise compiling and running a basic C++ program.
+
+The program prints one simple message on the screen.
