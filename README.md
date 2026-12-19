@@ -26,3 +26,5 @@ Expected output:
 ```text
 Hello, AI Course!
 ```
+
+This project is used to practise compiling and running a basic C++ program.
